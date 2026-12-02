@@ -1,0 +1,778 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Nama website di tab browser -->
+    <title>NEURO MOVE | Explore Your Body</title>
+
+    <!-- Menghubungkan file CSS -->
+    <link rel="stylesheet" href="neuro.css">
+
+    <!-- Font dari Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVBAR / MENU
+    ========================== -->
+    <header class="navbar">
+        <a href="#home" class="logo">
+            <span class="logo-icon">N</span>
+            NEURO<span class="logo-blue">MOVE</span>
+        </a>
+
+        <nav class="nav-menu">
+            <a href="#home">Home</a>
+            <a href="#nervous">Sistem Saraf</a>
+            <a href="#movement">Sistem Gerak</a>
+            <a href="#process">How It Works</a>
+            <a href="#quiz">Quiz</a>
+        </nav>
+
+        <a href="#quiz" class="nav-button">Test Your Knowledge ↗</a>
+
+        <!-- Tombol menu untuk mobile -->
+        <button class="menu-toggle" id="menuToggle">☰</button>
+    </header>
+
+
+    <!-- =========================
+         INTRO / HERO
+         Bagian pertama yang dilihat pengunjung
+    ========================== -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="hero-badge">
+                <span class="pulse-dot"></span>
+                HUMAN BIOLOGY INTERACTIVE EXPERIENCE
+            </div>
+
+            <h1>
+                YOUR BODY IS<br>
+                <span class="gradient-text">MORE AMAZING</span><br>
+                THAN YOU THINK.
+            </h1>
+
+            <p class="hero-description">
+                Pernah bertanya bagaimana tubuhmu bisa bergerak,
+                berpikir, merespons, bahkan melakukan sesuatu tanpa
+                kamu sadari? Semua itu memiliki sistem yang luar biasa.
+                Yuk, jelajahi bagaimana tubuh manusia bekerja!
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#nervous" class="primary-button">
+                    Start Exploring →
+                </a>
+
+                <a href="#process" class="secondary-button">
+                    How Your Body Works
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <h3>2</h3>
+                    <p>Major Systems</p>
+                </div>
+
+                <div class="stat-item">
+                    <h3>∞</h3>
+                    <p>Body Movements</p>
+                </div>
+
+                <div class="stat-item">
+                    <h3>1</h3>
+                    <p>Amazing Human Body</p>
+                </div>
+            </div>
+        </div>
+
+        <!--
+            AREA GAMBAR HERO
+            Kamu bisa mengganti area ini dengan gambar tubuh manusia.
+            Cara mengganti gambar ada di tutorial bawah.
+        -->
+        <div class="hero-image-placeholder model-3d">
+
+             <iframe
+                       title="The Nervous System"
+                       frameborder="0"
+                       allowfullscreen
+                       mozallowfullscreen="true"
+                       webkitallowfullscreen="true"
+                       allow="autoplay; fullscreen; xr-spatial-tracking"
+                       src="https://sketchfab.com/models/2e6be1399756494b9f185ce8c5900911/embed">
+             </iframe>
+
+        </div>
+            <div class="floating-card card-top">
+                <span class="floating-icon">⚡</span>
+                <div>
+                    <strong>Neural Signals</strong>
+                    <small>Information in motion</small>
+                </div>
+            </div>
+
+            <div class="floating-card card-bottom">
+                <span class="floating-icon">↗</span>
+                <div>
+                    <strong>Movement</strong>
+                    <small>Powered by your body</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            SCROLL TO EXPLORE ↓
+        </div>
+    </section>
+
+
+    <!-- =========================
+         INTRODUCTION
+         Pengantar website
+    ========================== -->
+    <section class="introduction section-padding">
+
+        <div class="section-label">01 — INTRODUCTION</div>
+
+        <div class="intro-grid">
+
+            <div>
+                <h2 class="section-title">
+                    Behind every movement,<br>
+                    <span class="gradient-text">there is a story.</span>
+                </h2>
+            </div>
+
+            <div class="intro-text">
+                <p>
+                    Saat kamu berjalan, menulis, bermain basket, atau
+                    mengambil sesuatu, tubuhmu sedang bekerja sama
+                    dengan sangat kompleks.
+                </p>
+
+                <p>
+                    Sistem saraf menerima informasi dan mengatur respons,
+                    sedangkan sistem gerak membantu tubuh menghasilkan
+                    gerakan. Keduanya bekerja bersama setiap saat.
+                </p>
+
+                <a href="#nervous" class="text-link">
+                    Discover the science behind it ↗
+                </a>
+            </div>
+        </div>
+
+        <div class="intro-cards">
+
+            <div class="intro-card">
+                <span class="card-number">01</span>
+                <div class="mini-icon">🧠</div>
+                <h3>Think</h3>
+                <p>Otak mengolah informasi dan mengatur berbagai aktivitas tubuh.</p>
+            </div>
+
+            <div class="intro-card">
+                <span class="card-number">02</span>
+                <div class="mini-icon">⚡</div>
+                <h3>Respond</h3>
+                <p>Sistem saraf menyampaikan informasi dan membantu tubuh merespons.</p>
+            </div>
+
+            <div class="intro-card">
+                <span class="card-number">03</span>
+                <div class="mini-icon">🏃</div>
+                <h3>Move</h3>
+                <p>Tulang, sendi, dan otot bekerja sama menghasilkan gerakan.</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- =========================
+         SISTEM SARAF
+    ========================== -->
+    <section class="nervous-section section-padding" id="nervous">
+
+        <div class="section-label">02 — NERVOUS SYSTEM</div>
+
+        <div class="section-heading">
+            <div>
+                <h2 class="section-title">
+                    Meet your body's<br>
+                    <span class="gradient-text">control center.</span>
+                </h2>
+            </div>
+
+            <p class="section-subtitle">
+                Sistem saraf adalah jaringan yang menerima rangsangan,
+                memproses informasi, dan mengatur respons tubuh.
+            </p>
+        </div>
+
+        <!-- AREA GAMBAR SISTEM SARAF -->
+        <div class="large-image-placeholder">
+            <div class="image-placeholder-content">
+               <img 
+                 src="https://images.openai.com/static-rsc-4/lXBSZc0pf29FILtVYXSooeLvRmRmQHC0hWrTT5gJoF3oWpnB0C6y9d4anLGm9bb5sLkhrCK3rjlF7k2PFXlLbRF5_1HyralGPJoe-IHZOabvDij0J0vg9rFWRV4vrMpuFS6Ii1T3tJzUDxczWopJ9BOMRlqlWesceOrYJGZ3JQpX4a6tt6qXgpwmJ95rLbKH?purpose=fullsize"
+                 alt="Human Nervous System"
+                 class="image-fill"
+                >
+            </div>
+        </div>
+
+        <!-- KARTU MATERI SISTEM SARAF -->
+        <div class="material-grid">
+
+            <!-- OTak -->
+            <article class="material-card">
+
+                <div class="material-top">
+                    <span class="material-number">01</span>
+                    <span class="material-tag">CONTROL CENTER</span>
+                </div>
+
+                <!-- AREA GAMBAR -->
+                <div class="material-image-placeholder">
+                    <img
+                        src="https://images.openai.com/static-rsc-4/3a-NE3mzt1QMmfaZcCn5ENAnGkuzAdNfH2UJGosXFuuq3Kv5TzX3FkqT9Q6MKEoXGi-XRC647ZT0XxJQQHsTruuv1T297wEMlo0Aie-Nu3RbA5sB0XRLHIjCwPsGxYEcyUplPLtqnGOZaF3egSQ0vVidft0hvt176yLK_rnPatt5wXQyn2Un_0-EB9TBcPbk?purpose=fullsize"
+                        class="image-fill"
+                        alt="Ilustrasi anatomi otak"
+                     >
+                </div>
+
+                <h3>Otak</h3>
+
+                <p>
+                    Otak merupakan pusat pengolahan informasi dan
+                    koordinasi tubuh. Otak membantu kita berpikir,
+                    mengingat, merasakan, dan mengatur berbagai aktivitas.
+                </p>
+
+                <div class="example-box">
+                    <strong>REAL LIFE EXAMPLE</strong>
+                    <p>
+                        Saat kamu membaca soal matematika, otak bekerja
+                        memahami informasi dan mencari solusi.
+                    </p>
+                </div>
+            </article>
+
+
+            <!-- SUMSUM TULANG BELAKANG -->
+            <article class="material-card">
+
+                <div class="material-top">
+                    <span class="material-number">02</span>
+                    <span class="material-tag">SIGNAL PATHWAY</span>
+                </div>
+
+                <!-- AREA GAMBAR -->
+                <div class="material-image-placeholder spinal-image">
+                   <img
+                       src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Spinal_Cord_Segments_and_body_representation.png"
+                       class="image-fill"
+                       alt="Anatomi sumsum tulang belakang dan segmen saraf"
+                    >
+                </div>
+
+                <h3>Sumsum Tulang Belakang</h3>
+
+                <p>
+                    Sumsum tulang belakang menjadi jalur penghantar
+                    impuls saraf dan berperan sebagai pusat refleks
+                    tertentu yang membantu respons cepat.
+                </p>
+
+                <div class="example-box">
+                    <strong>REAL LIFE EXAMPLE</strong>
+                    <p>
+                        Membantu mengatur respons refleks ketika tubuh
+                        menerima rangsangan tertentu.
+                    </p>
+                </div>
+            </article>
+
+
+            <!-- SARAF TEPI -->
+            <article class="material-card">
+
+                <div class="material-top">
+                    <span class="material-number">03</span>
+                    <span class="material-tag">CONNECTION NETWORK</span>
+                </div>
+
+                <!-- AREA GAMBAR -->
+                <div class="material-image-placeholder peripheral-image">
+                    <img
+                        src="https://images.alodokter.com/dk0z4ums3/image/upload/v1735788863/attached_image/fungsi-dendrit-dalam-sistem-saraf.jpg"
+                        class="image-fill"
+                        alt="Ilustrasi anatomi sistem saraf tepi"
+    >
+                </div>
+                <h3>Saraf Tepi</h3>
+
+                <p>
+                    Saraf tepi menghubungkan sistem saraf pusat
+                    dengan bagian-bagian tubuh. Saraf ini membantu
+                    membawa informasi dari tubuh dan menyampaikan
+                    perintah menuju bagian yang merespons.
+                </p>
+
+                <div class="example-box">
+                    <strong>REAL LIFE EXAMPLE</strong>
+                    <p>
+                        Saat tangan menyentuh benda, saraf membantu
+                        mengirimkan informasi tentang rangsangan tersebut.
+                    </p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- =========================
+         SISTEM GERAK
+    ========================== -->
+    <section class="movement-section section-padding" id="movement">
+
+        <div class="section-label">03 — MOVEMENT SYSTEM</div>
+
+        <div class="section-heading">
+            <div>
+                <h2 class="section-title">
+                    The mechanics<br>
+                    <span class="gradient-text">of movement.</span>
+                </h2>
+            </div>
+
+            <p class="section-subtitle">
+                Gerakan tubuh bukan terjadi begitu saja.
+                Tulang, sendi, dan otot memiliki peran berbeda
+                tetapi saling bekerja sama.
+            </p>
+        </div>
+
+        <!-- AREA GAMBAR SISTEM GERAK -->
+        <div class="large-image-placeholder movement-image">
+            <div class="image-placeholder-content">
+                <img
+                    src="https://images.openai.com/static-rsc-4/EtJxlOWggbiRJM2ghLtA6W4Q4eUCFCj7cZ6uCXbuqtyvrRoVk_6jZHQHaV4T5bKb5jOpDTqJ3jkHRPAC7qj_RfDnbr12lBLGwsNGg58Do1IY-jhpJDD-WVHtQOPtqENoB2gHSTlLXqNDvosjP1pCwaZnuCZj-E7p9jeiOIYuWBRjrtiZFEUe9vqlNdOZ1rpH?purpose=fullsize"
+                    class="image-fill"
+                    alt="Ilustrasi rangka dan otot manusia"
+                >
+            </div>
+        </div>
+
+        <div class="material-grid">
+
+            <!-- TULANG -->
+            <article class="material-card">
+
+                <div class="material-top">
+                    <span class="material-number">01</span>
+                    <span class="material-tag">SUPPORT</span>
+                </div>
+                <div class="material-image-placeholder">
+                    <img
+                        src="https://images.openai.com/static-rsc-4/DKCJF_w_s8iV2fAhRZ5we1PDVdyE2gjbcLYLAhHuBc9wN6kPX2Vttnhf1L9j5UER7ZjYUj4kWIYwCkh5rA3QPSMdmWYm70X2KL-LgYiUMWjgyz50UqbHdFsJua-1yU6K_CHxEbpg17F3GfO0C43EppEebbRcKaYEVB_v60Zes4Tq5egp4Bo-BLIiBuf4RAEi?purpose=fullsize"
+                        class="image-fill"
+                        alt="Ilustrasi rangka dan otot manusia"
+                     >
+                </div>
+
+                <h3>Tulang</h3>
+
+                <p>
+                    Tulang menopang tubuh, memberikan bentuk tubuh,
+                    dan melindungi organ-organ penting.
+                </p>
+
+                <div class="example-box">
+                    <strong>REAL LIFE EXAMPLE</strong>
+                    <p>
+                        Tulang tengkorak melindungi otak,
+                        sedangkan tulang kaki membantu menopang
+                        tubuh ketika berdiri.
+                    </p>
+                </div>
+            </article>
+
+
+            <!-- SENDI -->
+            <article class="material-card">
+
+                <div class="material-top">
+                    <span class="material-number">02</span>
+                    <span class="material-tag">FLEXIBILITY</span>
+                </div>
+
+                <div class="material-image-placeholder">
+                    <img
+                        src="https://images.openai.com/static-rsc-4/S7bteCo9ttvFeiKIpuNajTgwhusHe2mZh09bZXLHMwFM06-NZC97ZLdTJkP96DLwdW50RxV2e3ohGIsnW1LVnkkV6nuETzXA-WCKR2nTz6eibgAE6BpCNPHZ5iI6-6EGjxUMdN62rG8EH_hGJbCHX9uy9Hfq9a_LJzCujRIbFl0WSpn5gkhdW-y5tu_cpkrn?purpose=fullsize"
+                        class="image-fill"
+                        alt="Ilustrasi sendi manusia"
+                     >
+                </div>
+
+                <h3>Sendi</h3>
+
+                <p>
+                    Sendi merupakan tempat bertemunya tulang
+                    yang memungkinkan berbagai jenis gerakan.
+                </p>
+
+                <div class="example-box">
+                    <strong>REAL LIFE EXAMPLE</strong>
+                    <p>
+                        Sendi siku membantu kamu menekuk dan
+                        meluruskan lengan ketika menulis.
+                    </p>
+                </div>
+            </article>
+
+
+            <!-- OTOT -->
+            <article class="material-card">
+
+                <div class="material-top">
+                    <span class="material-number">03</span>
+                    <span class="material-tag">POWER</span>
+                </div>
+
+                <div class="material-image-placeholder">
+                    <img
+                        src="https://images.openai.com/static-rsc-4/QNGV9ukbSs3bdO3l6jxfOgUm82gv-0f41K63MIcZDXmGVGqhd_9f-2FTNGuYFvKB5gZl2UuCcUtEfYCmeaWUKpFX6459tlIWAWuSx43mA_oVlFnsQHoMiOqev9s9XJHl1Ldjg7GL4q15UzegPQsbfeuVbQBQH_54h6_MYhzCef-RkS89CG7O8bI7MDw-9sc_?purpose=fullsize"
+                        class="image-fill"
+                        alt="Ilustrasi otot manusia"
+                     >
+                </div>
+
+                <h3>Otot</h3>
+
+                <p>
+                    Otot menghasilkan gerakan melalui kontraksi
+                    dan relaksasi. Otot bekerja bersama tulang
+                    dan sendi agar tubuh bisa bergerak.
+                </p>
+
+                <div class="example-box">
+                    <strong>REAL LIFE EXAMPLE</strong>
+                    <p>
+                        Saat mengangkat tas, otot lengan
+                        berkontraksi untuk menghasilkan gerakan.
+                    </p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- =========================
+         HOW IT WORKS
+         Hubungan sistem saraf dan gerak
+    ========================== -->
+    <section class="process-section section-padding" id="process">
+
+        <div class="section-label">04 — THE CONNECTION</div>
+
+        <h2 class="section-title centered-title">
+            How does your body<br>
+            <span class="gradient-text">actually move?</span>
+        </h2>
+
+        <p class="section-subtitle centered-subtitle">
+            Sistem saraf dan sistem gerak bekerja sama.
+            Berikut gambaran sederhananya.
+        </p>
+
+        <!-- AREA GAMBAR ALUR -->
+        <div class="large-image-placeholder process-image">
+            <div class="image-placeholder-content">
+                <img
+                    src="https://images.openai.com/static-rsc-4/8LzjYWvgztDkYKB9UvV_u-uCLRD9rpvcoc8iqFTP_jpKCM3jqygH_liQRYbaCUg43gCjDpTYYiT225iBqlxlg1EkK4C0Qo2SSuY7-y6F0yxs8d-jr4ciyV-_aMk7o14TU8bi9zhrjVzKWq8WecdRG9i--I5b7236i-GSXKnRqkx0kmW7OUBlYgae6avut6WD?purpose=fullsize"
+                    class="image-fill"
+                    alt="Ilustrasi alur kerja sistem saraf dan gerak"
+                >
+            </div>
+        </div>
+
+        <!-- FLOW / ALUR -->
+        <div class="flow-container">
+
+            <div class="flow-step">
+                <span class="flow-number">01</span>
+                <div class="flow-icon">👁️</div>
+                <h3>Stimulus</h3>
+                <p>Tubuh menerima rangsangan dari lingkungan.</p>
+            </div>
+
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-step">
+                <span class="flow-number">02</span>
+                <div class="flow-icon">📡</div>
+                <h3>Signal</h3>
+                <p>Informasi diteruskan melalui jalur saraf.</p>
+            </div>
+
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-step">
+                <span class="flow-number">03</span>
+                <div class="flow-icon">🧠</div>
+                <h3>Processing</h3>
+                <p>Informasi diproses oleh sistem saraf.</p>
+            </div>
+
+            <div class="flow-arrow">→</div>
+
+            <div class="flow-step">
+                <span class="flow-number">04</span>
+                <div class="flow-icon">💪</div>
+                <h3>Response</h3>
+                <p>Otot merespons dan menghasilkan gerakan.</p>
+            </div>
+
+        </div>
+
+
+        <!-- GERAK SADAR DAN REFLEKS -->
+        <div class="movement-comparison">
+
+            <div class="comparison-card conscious">
+
+                <div class="comparison-label">TYPE 01</div>
+
+                <div class="comparison-icon">🧍</div>
+
+                <h3>Gerak Sadar</h3>
+
+                <p>
+                    Gerakan yang dilakukan dengan kesadaran
+                    dan umumnya melibatkan pengolahan oleh otak.
+                </p>
+
+                <div class="comparison-example">
+                    <strong>Contoh:</strong>
+                    <p>Menendang bola, menulis, berjalan, mengambil buku.</p>
+                </div>
+
+            </div>
+
+
+            <div class="comparison-card reflex">
+
+                <div class="comparison-label">TYPE 02</div>
+
+                <div class="comparison-icon">⚡</div>
+
+                <h3>Gerak Refleks</h3>
+
+                <p>
+                    Respons otomatis dan cepat terhadap rangsangan
+                    tertentu. Pada refleks tertentu, sumsum tulang
+                    belakang dapat memproses respons tanpa menunggu
+                    perintah sadar dari otak.
+                </p>
+
+                <div class="comparison-example">
+                    <strong>Contoh:</strong>
+                    <p>Refleks menarik tangan saat terkena rangsangan panas.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FUN FACT
+    ========================== -->
+    <section class="fact-section section-padding">
+
+        <div class="fact-content">
+
+            <div class="fact-label">DID YOU KNOW?</div>
+
+            <h2>
+                Your body doesn't<br>
+                <span class="gradient-text">wait to think.</span>
+            </h2>
+
+            <p>
+                Beberapa respons tubuh berlangsung sangat cepat.
+                Gerak refleks membantu tubuh merespons rangsangan
+                tertentu tanpa menunggu keputusan sadar.
+            </p>
+
+            <a href="#quiz" class="primary-button">
+                Ready for the quiz? →
+            </a>
+
+        </div>
+
+        <!-- AREA GAMBAR FUN FACT -->
+        <div class="fact-image-placeholder">
+            <img
+                src="https://www.enworld.org/media/neuron-activated-jpg.135100/full"
+                class="image-fill"
+                alt="Ilustrasi neuron yang aktif"
+            >
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         QUIZ
+    ========================== -->
+    <section class="quiz-section section-padding" id="quiz">
+
+        <div class="section-label">05 — KNOWLEDGE CHECK</div>
+
+        <div class="quiz-heading">
+
+            <h2 class="section-title">
+                Let's test your<br>
+                <span class="gradient-text">brain power.</span>
+            </h2>
+
+            <p class="section-subtitle">
+                Sudah menjelajahi materinya? Sekarang waktunya
+                membuktikan seberapa jauh kamu memahaminya.
+            </p>
+
+        </div>
+
+        <!-- KOTAK QUIZ -->
+        <div class="quiz-box" id="quizBox">
+
+            <!-- Progress Quiz -->
+            <div class="quiz-top">
+
+                <span id="questionCounter">QUESTION 1 / 5</span>
+
+                <div class="quiz-progress">
+                    <div class="quiz-progress-fill" id="progressFill"></div>
+                </div>
+
+            </div>
+
+            <!-- Tempat pertanyaan -->
+            <h3 id="questionText">Pertanyaan akan muncul di sini.</h3>
+
+            <!-- Tempat pilihan jawaban -->
+            <div class="answer-container" id="answerContainer">
+                <!-- Pilihan dibuat oleh JavaScript -->
+            </div>
+
+            <!-- Feedback jawaban -->
+            <div id="feedback" class="feedback"></div>
+
+            <!-- Tombol quiz -->
+            <button class="primary-button quiz-button" id="nextButton" disabled>
+                Pilih jawaban terlebih dahulu
+            </button>
+
+        </div>
+
+        <!-- HASIL QUIZ -->
+        <div class="quiz-result hidden" id="quizResult">
+
+            <div class="result-icon" id="resultIcon">🏆</div>
+
+            <p class="result-label">QUIZ COMPLETED</p>
+
+            <h2 id="resultTitle">Amazing!</h2>
+
+            <div class="score-circle">
+                <span id="scoreNumber">0</span>
+                <small>YOUR SCORE</small>
+            </div>
+
+            <p id="resultMessage"></p>
+
+            <button class="primary-button" id="restartButton">
+                Try Again ↻
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CONCLUSION / PENUTUP
+    ========================== -->
+    <section class="conclusion-section section-padding">
+
+        <div class="conclusion-content">
+
+            <div class="section-label">06 — FINAL THOUGHT</div>
+
+            <h2>
+                Every movement is a<br>
+                <span class="gradient-text">masterpiece of science.</span>
+            </h2>
+
+            <p>
+                Tubuh manusia bukan sekadar kumpulan organ.
+                Setiap sistem memiliki peran dan bekerja sama
+                menciptakan kehidupan, aktivitas, serta gerakan
+                yang kita lakukan setiap hari.
+            </p>
+
+            <a href="#home" class="primary-button">
+                Explore Again ↑
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+    <footer class="footer">
+
+        <a href="#home" class="logo">
+            <span class="logo-icon">N</span>
+            NEURO<span class="logo-blue">MOVE</span>
+        </a>
+
+        <p>
+            An interactive journey through the human nervous
+            and movement systems.
+        </p>
+
+        <div class="footer-bottom">
+            <span>IPAS PROJECT — GRADE X PPLG</span>
+            <span>© 2026 NEURO MOVE</span>
+        </div>
+
+    </footer>
+
+
+    <!-- Menghubungkan file JavaScript -->
+    <script src="neuro.js"></script>
+
+</body>
+</html>
